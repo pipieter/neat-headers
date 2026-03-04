@@ -10,6 +10,7 @@ set(CMAKE_CXX_STANDARD 20)
 include_directories(../include)
 
 add_executable(allocators allocators.cpp)
+add_executable(approx     approx.cpp)
 add_executable(ecs        ecs.cpp)
 add_executable(math       math.cpp)
 add_executable(test       test.cpp)
