@@ -7,9 +7,9 @@ using neat::approx::approx;
 void test_approx_number() {
     NEAT_TEST_ASSERT(0.3 != 0.1 + 0.2);  // On most systems, this is not equal due to floating point errors
     NEAT_TEST_ASSERT(0.3 == approx(0.1 + 0.2));
-    NEAT_TEST_ASSERT(0.5 == approx(0.5));
     NEAT_TEST_ASSERT(approx(0.1 + 0.2) == 0.3);
-
+    
+    NEAT_TEST_ASSERT(0.5 == approx(0.5));
     NEAT_TEST_ASSERT(0.500001 == approx(0.5, 1e-4));
     NEAT_TEST_ASSERT(0.500001 != approx(0.5, 1e-8));
 }
